@@ -1,0 +1,64 @@
+body{
+    margin: 0;
+    padding: 0;
+    
+    background: #C98595;
+background: linear-gradient(90deg, rgba(201, 133, 149, 1) 0%,rgba(91, 76, 100, 1) 100%);
+     min-height: 100vh;
+  display: flex;
+  
+}
+.bg{
+  margin: 80px;
+    
+    height: 500px;
+    width: 100%;
+    flex-direction: row;
+    display: flex;
+}
+.text{
+    margin: auto;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #f6e1e6;
+    text-shadow: 2px 2px 4px #000000;
+}
+.imgg{
+    height: 300px;
+    width: 300px;
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(45deg, #5b4c64, #c98595);
+}
+.bord{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  border: 2px solid #f7b8ee;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+  height: 200px;
+  width: 200px;
+  margin: 40px;
+
+}
+.grad-btn{
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    background: linear-gradient(45deg, #ff4fd8, #7b2cff);
+    transition: 0.3s ease;
+}
+
+.grad-btn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(123,44,255,0.4);
+}
+
